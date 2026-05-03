@@ -1,2 +1,6 @@
 assistente = input ("Digite o nome do assistente")
 grupo = input ("Digite o código do grupo")
+codigo = input ("Digite o código da empresa")
+nome = input ("Digite o nome da empresa")
+cnpj = input ("Digite o cnpj da empresa")
+vigencia = input ("Digite a data de inicio - dd/mm/aaaa")
